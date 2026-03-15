@@ -1,10 +1,13 @@
-import {useGame} from "./GameContext";
+import {useGame} from "/src/GameContext";
+import "/src/index.css";
 
-export default function WhackAMole({moleHole, emptyHole}) {
-    const {isRunning} = useGame();
-    const holeClass = (isRunning && moleHole) ? "moleHole" : null;
+export function WhackAMole() {
+    const { moleHole } = useGame();
+    const moleHoleClass = moleHole ? "moleHole" : null;
 
     return (
-            <li className={`whack-a-mole ${holeClass}`}>{emptyHole}</li>
+    <>
+      <li className={`hole ${moleHoleClass}`}><img src="hole.png"></img></li>
+    </>
     )
 }

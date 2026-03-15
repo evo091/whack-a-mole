@@ -3,21 +3,33 @@ import { useContext, createContext, useState } from "react";
 const GameContext = createContext({});
 
 export const GameProvider = ({ children }) => {
-    const [isRunning, setIsRunning] = useState();
-
-    const gameState = {
+    const [gameState, setGameState] = useState({
         isRunning: false,
         score: 0,
+        });
+
+    const startGame = () => {
+        setGameState({...gameState, isRunning: true});
+    };
+
+    const stopGame = () => {
+        setGameState({...gameState, isRunning: false});
     }
 
-    const toggleGameState = () => {
-        setIsRunning(isRunning=> !isRunning);
-    };
+    const moleHole = () => {
+        console.log(moleHole)
+    }
+
+    const clickMole = () => {
+        console.log(clickMole)
+    }
 
     const gameContextValue = {
         gameState,
-        toggleGameState,
-        isRunning,
+        startGame,
+        stopGame,
+        moleHole,
+        clickMole,
     };
 
     return (
@@ -26,7 +38,6 @@ export const GameProvider = ({ children }) => {
         </GameContext>
     );
 }
-
 
 export const useGame = () => {
     return useContext(GameContext);

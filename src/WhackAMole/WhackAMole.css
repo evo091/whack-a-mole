@@ -1,0 +1,14 @@
+/**li {
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
+*/
+
+li {
+    list-style: none;
+    display: grid;
+    grid-template-rows: auto;
+}

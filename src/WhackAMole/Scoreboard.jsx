@@ -1,13 +1,14 @@
 import { WhackAMole } from "/src/WhackAMole/WhackAMole";
 import { useGame } from "/src/GameContext";
+import "/src/WhackAMole/Scoreboard.css"
 
 export default function Scoreboard() {
     const { gameState, stopGame } = useGame();
 
     return (
         <section className="holes" id="holes">
-            <div>
-                <p>Score: {gameState.score}</p>
+            <div className="scoreboard">
+                <p id="score">Score: {gameState.score}</p>
                 <button
                     id="restart"
                     className="restart-button"

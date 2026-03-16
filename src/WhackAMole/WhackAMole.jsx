@@ -1,21 +1,25 @@
 import {useGame} from "/src/GameContext";
-import "/src/WhackAMole/WhackAMole.css";
+//import "/src/WhackAMole/WhackAMole.css";
+import "/src/index.css"
 
 export function WhackAMole() {
-    const { moleHole } = useGame();
-    const moleHoleClass = moleHole ? "moleHole" : null;
+    const { gameState } = useGame();
+ 
+    const holes = [];
+
+    for (let i = 0; i < 9; i++) {
+      if (i == gameState.moleHole) {
+        holes.push(<li key={i} className="mole hole"></li>)
+      } else {
+          holes.push(
+          <li key={i} className="hole"></li>
+        )
+      }
+    }
 
     return (
     <>
-      <li className={`hole ${moleHoleClass}`}><img src="hole.png"></img></li>
-      <li className={`hole ${moleHoleClass}`}><img src="hole.png"></img></li>
-      <li className={`hole ${moleHoleClass}`}><img src="hole.png"></img></li>
-      <li className={`hole ${moleHoleClass}`}><img src="hole.png"></img></li>
-      <li className={`hole ${moleHoleClass}`}><img src="hole.png"></img></li>
-      <li className={`hole ${moleHoleClass}`}><img src="hole.png"></img></li>
-      <li className={`hole ${moleHoleClass}`}><img src="hole.png"></img></li>
-      <li className={`hole ${moleHoleClass}`}><img src="hole.png"></img></li>
-      <li className={`hole ${moleHoleClass}`}><img src="hole.png"></img></li>
+      {holes}
     </>
     )
 }

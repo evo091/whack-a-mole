@@ -6,6 +6,7 @@ export const GameProvider = ({ children }) => {
     const [gameState, setGameState] = useState({
         isRunning: false,
         score: 0,
+        moleHole: 1,
         });
 
     const startGame = () => {
@@ -16,10 +17,6 @@ export const GameProvider = ({ children }) => {
         setGameState({...gameState, isRunning: false});
     }
 
-    const moleHole = () => {
-        console.log(moleHole)
-    }
-
     const clickMole = () => {
         console.log(clickMole)
     }
@@ -28,7 +25,6 @@ export const GameProvider = ({ children }) => {
         gameState,
         startGame,
         stopGame,
-        moleHole,
         clickMole,
     };
 

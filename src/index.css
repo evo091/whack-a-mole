@@ -1,3 +1,6 @@
+* {
+    box-sizing: border-box;
+}
 
 .hole {
   background: url("/hole.png") no-repeat center/contain;
@@ -6,4 +9,11 @@
 .mole {
   background-image: url("/mole.png");
 }
+
+li {
+    list-style: none;
+    display: grid;
+    grid-template-rows: auto;
+}
+
 

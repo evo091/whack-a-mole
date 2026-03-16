@@ -1,6 +1,6 @@
 import { WhackAMole } from "/src/WhackAMole/WhackAMole";
 import { useGame } from "/src/GameContext";
-import "/src/WhackAMole/Scoreboard.css"
+import "/src/index.css"
 
 export default function Scoreboard() {
     const { gameState, stopGame } = useGame();

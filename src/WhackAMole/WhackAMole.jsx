@@ -3,13 +3,13 @@ import {useGame} from "/src/GameContext";
 import "/src/index.css"
 
 export function WhackAMole() {
-    const { gameState } = useGame();
+    const { gameState, clickMole } = useGame();
  
     const holes = [];
 
     for (let i = 0; i < 9; i++) {
       if (i == gameState.moleHole) {
-        holes.push(<li key={i} className="mole hole"></li>)
+        holes.push(<li key={i} className="mole hole" onClick={clickMole}></li>)
       } else {
           holes.push(
           <li key={i} className="hole"></li>

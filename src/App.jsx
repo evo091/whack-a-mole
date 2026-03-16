@@ -14,6 +14,7 @@ export default function App() {
 
   //const moles = useRef(moleToHole());
   const {gameState} = useGame();
+  console.log(gameState);
 
     return (
       <>

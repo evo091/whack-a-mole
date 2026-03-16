@@ -2,13 +2,6 @@
     box-sizing: border-box;
 }
 
-.holes {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-
-}
-
 .scoreboard {
     font-family: monospace;
     display: flex;
